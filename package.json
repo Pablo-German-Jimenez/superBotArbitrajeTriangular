@@ -1,0 +1,19 @@
+{
+  "name": "botarbitrajetriangularbinance",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+  
+     "dev": "node --env-file .env --watch bot.js",
+       "start": "node --env-file .env bot.js"
+  },
+  "keywords": [],
+  "author": "dev.BboyLinkin",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "ccxt": "^4.5.38",
+    "dotenv": "^17.3.1"
+  }
+}
